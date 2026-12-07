@@ -1,6 +1,6 @@
 ---
 title: "Welcome to the journal"
-date: "2026-11-16"
+date: "2023-11-16"
 description: "A quick introduction to the work I do, how I collaborate, and what you can expect from this journal."
 ---
 

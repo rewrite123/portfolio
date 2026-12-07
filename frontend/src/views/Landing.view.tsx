@@ -174,7 +174,7 @@ export default function Landing() {
       <section className="section page-wrap section-tight" aria-labelledby="approach-heading">
         <div className="section-heading">
           <p className="eyebrow">HOW I PUT THE PIECES TOGETHER</p>
-          <h2 id="approach-heading">More than a list of tools.</h2>
+          <h2 id="approach-heading">More than code - systems thinking in action.</h2>
           <p>Across past projects, the work has included product thinking, hands-on delivery, and the details that make software useful after launch.</p>
         </div>
         <div className="domain-grid">
